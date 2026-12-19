@@ -2,7 +2,7 @@
 
 A production-style **ASP.NET Core 8 Web API** starter built with clean-architecture layering — JWT authentication, Swagger/OpenAPI, Entity Framework Core, Redis distributed caching with the cache-aside pattern, and centralised error handling.
 
-Built by [Abhishek Rana (Avi)](https://github.com/abhipiu), Senior .NET Full-Stack Developer, as a reference for how I structure enterprise APIs.
+Built by [Abhishek Rana (Avi)](https://github.com/avi-dotnet), Senior .NET Full-Stack Developer, as a reference for how I structure enterprise APIs.
 
 ## Features
 
@@ -44,7 +44,7 @@ flowchart LR
 ### Run
 
 ```bash
-git clone https://github.com/abhipiu/dotnet-clean-api-starter.git
+git clone https://github.com/avi-dotnet/dotnet-clean-api-starter.git
 cd dotnet-clean-api-starter
 dotnet build src/CleanApi.Api
 dotnet run --project src/CleanApi.Api
